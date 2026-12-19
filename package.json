@@ -75,7 +75,7 @@
     "@nextcloud/vite-config": "^2.5.4",
     "@nextcloud/vue": "^9.15.0",
     "@playwright/experimental-ct-vue": "^1.62.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
