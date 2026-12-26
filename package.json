@@ -82,7 +82,7 @@
     "eslint": "^10.17.0",
     "gettext-parser": "^10.0.4",
     "happy-dom": "^21.0.4",
-    "sass-embedded": "^1.109.0",
+    "sass-embedded": "^2.3.0",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
     "vitest": "^5.0.0",
